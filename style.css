@@ -1,0 +1,59 @@
+.logo {
+    height: 100px;
+}
+
+.header {
+    padding: 0px;
+}
+
+.ponosdeda {
+    background-color: lightgray;
+    width: 250px;
+    padding: 15px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+}
+.red1 {
+    padding: 60px;
+}
+.cardimg {
+    width: 100%;
+     border-radius: 10px;
+}
+.header {
+    margin-bottom: 50px;
+}
+.footer {
+    background-color: gray;
+    padding: 50px;
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.social {
+    width: 80px;
+    height: 80px;
+    background: white;
+    display: inline-block;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0,5s;
+}
+.social:hover {
+    background-color: yellow;
+    border-radius: 10px;
+}
+.g1 {
+    width: 600px;
+    height: 600px;
+}
+body {
+        font-family: "Science Gothic", sans-serif;
+}
+
+.red1 {
+    font-size: 12px;
+}
